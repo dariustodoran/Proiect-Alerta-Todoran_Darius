@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F0F0">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F8F4F4"
+        android:backgroundTint="#F6E7F6"
+        android:paddingBottom="40dp">
+
+        <Button
+            android:id="@+id/btnSOS"
+            android:layout_width="183dp"
+            android:layout_height="156dp"
+            android:layout_marginTop="40dp"
+            android:backgroundTint="#E71708"
+            android:text="SOS"
+            android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnMic"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="20dp"
+            android:background="@android:drawable/btn_default"
+            android:contentDescription="Microfon"
+            android:src="@android:drawable/ic_btn_speak_now"
+            app:layout_constraintEnd_toEndOf="@+id/btnSOS"
+            app:layout_constraintHorizontal_bias="0.495"
+            app:layout_constraintStart_toStartOf="@+id/btnSOS"
+            app:layout_constraintTop_toBottomOf="@+id/btnSOS" />
+
+        <Button
+            android:id="@+id/btnToggleGeofence"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="40dp"
+            android:layout_marginTop="50dp"
+            android:backgroundTint="#4CAF50"
+            android:text="START GEOFENCING"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnMic" />
+
+        <Button
+            android:id="@+id/btnToggleInactivitate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="40dp"
+            android:text="ACTIVARE INACTIVITATE"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnToggleGeofence" />
+
+        <Button
+            android:id="@+id/btnToggleMeteo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="40dp"
+            android:backgroundTint="#2196F3"
+            android:text="START METEO"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnToggleInactivitate" />
+
+        <EditText
+            android:id="@+id/etMesajProgramat"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="40dp"
+            android:layout_marginTop="40dp"
+            android:hint="Mesaj: "
+            android:minHeight="48dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnToggleMeteo" />
+
+        <Spinner
+            android:id="@+id/spSecundeProgramate"
+            android:layout_width="150dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.498"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etMesajProgramat" />
+
+        <Button
+            android:id="@+id/btnStartTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="50dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#FF9800"
+            android:text="START TIMER"
+            app:layout_constraintEnd_toStartOf="@+id/spSecundeProgramate"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/spSecundeProgramate" />
+
+        <Button
+            android:id="@+id/btnStopTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="50dp"
+            android:backgroundTint="#9E9E9E"
+            android:text="STOP TIMER"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toEndOf="@+id/btnStartTimer"
+            app:layout_constraintTop_toBottomOf="@+id/spSecundeProgramate" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

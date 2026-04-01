@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Proiect Todoran Darius Alerta</string>
+    <string-array name="timpi_array">
+        <item>10 secunde</item>
+        <item>20 secunde</item>
+        <item>30 secunde</item>
+    </string-array>
+</resources>
